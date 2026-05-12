@@ -1,5 +1,5 @@
-# Controle de Financas
-Sistema para controlar financas e investimentos 
+# Financial control system
+A financial control system to save and analyze all your transactions.
 
 <img width="1350" height="640" alt="Captura de tela 2025-08-25 105702" src="https://github.com/user-attachments/assets/4ea3cf34-9bb0-499f-b40e-075131a7c26a" />
 
